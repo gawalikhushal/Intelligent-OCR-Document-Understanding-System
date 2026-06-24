@@ -1,0 +1,15 @@
+streamlit
+opencv-python
+torch
+torchvision
+transformers
+pymupdf
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+pillow
+accelerate
+huggingface-hub
+easyocr
+pytesseract

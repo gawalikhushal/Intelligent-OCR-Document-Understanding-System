@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary and output folders
+temp/
+data/
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
